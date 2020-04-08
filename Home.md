@@ -1,3 +1,3 @@
-# [点我进入啪啪网](https://gotoav.net)
+# [点我进入--亚妹喋网](https://gotoav.net)
 记住以下网址不迷路：
 > 4000lu.com
