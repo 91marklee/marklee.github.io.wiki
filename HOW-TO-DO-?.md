@@ -1,3 +1,3 @@
-# [点我进入啪啪网](https://gotoav.net?from=NDAwMGx1LmNvbQ==)
+# [点我进入 亚妹碟网](https://gotoav.net?from=NDAwMGx1LmNvbQ==)
 记住以下网址不迷路：
 > 4000lu.com
